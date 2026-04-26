@@ -8,7 +8,7 @@
 
 ## Sprint 1 - Fundamenty projektu i architektura
 
-## Product owner: Jakub Wołczko
+### Product owner: Jakub Wołczko
 
 | ID | Historyjka | SP |
 | --- | --- | ---: |
