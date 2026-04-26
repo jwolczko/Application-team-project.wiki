@@ -1,12 +1,12 @@
 # Opis funkcjonalności systemu Calisia
 
-## Cel systemu
+## 1. Cel systemu
 
 Calisia to aplikacja bankowości internetowej dla klientów indywidualnych. System pozwala klientowi założyć profil, zalogować się do bankowości, przeglądać posiadane produkty finansowe oraz wykonywać podstawowe operacje na rachunkach, w tym przelewy i obciążenia konta.
 
 Rozwiązanie składa się z aplikacji webowej dla klienta, API backendowego oraz dwóch baz danych: operacyjnej i odczytowej. Taki podział wspiera oddzielenie zapisu operacji bankowych od szybkiego prezentowania danych na dashboardzie klienta.
 
-## Obsługa klienta
+## 2. Obsługa klienta
 
 System umożliwia rejestrację nowego klienta z podaniem imienia, nazwiska, adresu e-mail, hasła oraz typu klienta. Dostępne są dwa typy klienta: Standard oraz Prestige.
 
