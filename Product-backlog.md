@@ -8,6 +8,8 @@
 
 ## Sprint 1 - Fundamenty projektu i architektura
 
+## Product owner: Jakub Wołczko
+
 | ID | Historyjka | SP |
 | --- | --- | ---: |
 | S1-01 | Jako zespół chcemy przygotować strukturę rozwiązania backendowego, aby rozwijać system modułowo. | 5 |
